@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+uploads/
+
+# DICOM files - keep local until reviewed
+*.dcm
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test cache
+.pytest_cache/

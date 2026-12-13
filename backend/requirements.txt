@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pydicom
+numpy
+opencv-python
+matplotlib
+pytesseract
+torch
+torchvision
+torchxrayvision
+pytest
